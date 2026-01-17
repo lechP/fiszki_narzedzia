@@ -1,0 +1,172 @@
+[
+  {
+    "title": "allen key",
+    "image": "allen_key.png",
+    "sentence": "Use an <strong>allen key</strong> to tighten the bolt."
+  },
+  {
+    "title": "crowbar",
+    "image": "crowbar.png",
+    "sentence": "He used a <strong>crowbar</strong> to pry open the old door."
+  },
+  {
+    "title": "hammer",
+    "image": "hammer.png",
+    "sentence": "I hit the nail with a <strong>hammer</strong>."
+  },
+  {
+    "title": "pliers",
+    "image": "pliers.png",
+    "sentence": "Grab the wire with <strong>pliers</strong> and pull gently."
+  },
+  {
+    "title": "screwdriver",
+    "image": "screwdriver.png",
+    "sentence": "I need a <strong>screwdriver</strong> to remove this screw."
+  },
+  {
+    "title": "spanner",
+    "image": "spanner.png",
+    "sentence": "Tighten the nut with a <strong>spanner</strong>."
+  },
+  {
+    "title": "utility knife",
+    "image": "utility_knife.png",
+    "sentence": "Cut the cardboard with a <strong>utility knife</strong>."
+  },
+  {
+    "title": "axe",
+    "image": "axe.png",
+    "sentence": "I use an <strong>axe</strong> to chop the wood."
+  },
+  {
+    "title": "drill",
+    "image": "drill.png",
+    "sentence": "Use a <strong>drill</strong> to make a hole in the wall."
+  },
+  {
+    "title": "hose",
+    "image": "hose.png",
+    "sentence": "I water the garden with a <strong>hose</strong>."
+  },
+  {
+    "title": "rake",
+    "image": "rake.png",
+    "sentence": "In autumn, I use a <strong>rake</strong> to gather leaves."
+  },
+  {
+    "title": "shears",
+    "image": "shears.png",
+    "sentence": "Garden <strong>shears</strong> make trimming bushes easier."
+  },
+  {
+    "title": "spirit level",
+    "image": "spirit_level.png",
+    "sentence": "Check the shelf with a <strong>spirit level</strong> before drilling."
+  },
+  {
+    "title": "watering can",
+    "image": "watering_can.png",
+    "sentence": "I use a <strong>watering can</strong> for the potted plants."
+  },
+  {
+    "title": "broom",
+    "image": "broom.png",
+    "sentence": "Sweep the floor with a <strong>broom</strong>."
+  },
+  {
+    "title": "file",
+    "image": "file.png",
+    "sentence": "Smooth the sharp edge with a <strong>file</strong>."
+  },
+  {
+    "title": "ladder",
+    "image": "ladder.png",
+    "sentence": "I climbed a <strong>ladder</strong> to clean the gutters."
+  },
+  {
+    "title": "router",
+    "image": "router.png",
+    "sentence": "Use a <strong>router</strong> to shape the edge of the wood."
+  },
+  {
+    "title": "shed",
+    "image": "shed.png",
+    "sentence": "We keep the tools in the <strong>shed</strong>."
+  },
+  {
+    "title": "square",
+    "image": "square.png",
+    "sentence": "Use a <strong>square</strong> to mark a straight right angle."
+  },
+  {
+    "title": "wheelbarrow",
+    "image": "wheelbarrow.png",
+    "sentence": "I carried soil in a <strong>wheelbarrow</strong>."
+  },
+  {
+    "title": "chisel",
+    "image": "chisel.png",
+    "sentence": "He used a <strong>chisel</strong> to carve the wood."
+  },
+  {
+    "title": "flower pots",
+    "image": "flower_pots.png",
+    "sentence": "I planted herbs in new <strong>flower pots</strong>."
+  },
+  {
+    "title": "nail gun",
+    "image": "nail_gun.png",
+    "sentence": "A <strong>nail gun</strong> can fasten boards quickly."
+  },
+  {
+    "title": "saw",
+    "image": "saw.png",
+    "sentence": "Use a <strong>saw</strong> to cut the plank to size."
+  },
+  {
+    "title": "soldering iron",
+    "image": "soldering_iron.png",
+    "sentence": "I fixed the cable with a <strong>soldering iron</strong>."
+  },
+  {
+    "title": "tape measure",
+    "image": "tape_measure.png",
+    "sentence": "Measure the board with a <strong>tape measure</strong>."
+  },
+  {
+    "title": "wrench",
+    "image": "wrench.png",
+    "sentence": "I loosened the bolt with a <strong>wrench</strong>."
+  },
+  {
+    "title": "clamps",
+    "image": "clamps.png",
+    "sentence": "Hold the pieces together with <strong>clamps</strong> while the glue dries."
+  },
+  {
+    "title": "greenhouse",
+    "image": "greenhouse.png",
+    "sentence": "Tomatoes grow well in a <strong>greenhouse</strong>."
+  },
+  {
+    "title": "plane",
+    "image": "plane.png",
+    "sentence": "Use a <strong>plane</strong> to smooth the surface of the wood."
+  },
+  {
+    "title": "scissors",
+    "image": "scissors.png",
+    "sentence": "Cut the paper with <strong>scissors</strong>."
+  },
+  {
+    "title": "spade",
+    "image": "spade.png",
+    "sentence": "Dig a hole with a <strong>spade</strong>."
+  },
+  {
+    "title": "trowel",
+    "image": "trowel.png",
+    "sentence": "I used a <strong>trowel</strong> to plant the seedlings."
+  }
+]
